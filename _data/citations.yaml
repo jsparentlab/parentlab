@@ -1,5 +1,28 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.64898/2026.12.10.772680
+  title: AGO2 and AGO3 restrain RNA-directed DNA methylation to enable transcriptional
+    recovery from heat stress
+  authors:
+  - Jason Lynn
+  - "Jean-S\xE9bastien Parent"
+  - Evan Ernst
+  - Jonathan Cahn
+  - Vijina Varapparambath
+  - David Zimmerman
+  - Samantha Blau
+  - Harper Lowrey
+  - Liam G. Spielmann
+  - Joseph Simorowski
+  - Uma Ramu
+  - Robert A. Martienssen
+  publisher: openRxiv
+  date: '2026-12-15'
+  link: https://doi.org/hcx9ks
+  orcid: 0000-0001-7859-7415
+  jean-sebastien-parent: true
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1101/2023.05.27.542553
   title: Pseudouridine guides germline small RNA transport and epigenetic inheritance
   authors:
